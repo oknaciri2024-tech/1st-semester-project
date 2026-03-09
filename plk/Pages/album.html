@@ -1,0 +1,140 @@
+<!--Plusieurs éléments sont réalisés à l'aide de W3Schools-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/stylesheet.css">
+    <link rel="icon" type="image/x-icon" href="../Icons/Website Icon.png">
+    <title>Albums, mixtapes</title>
+</head>
+<body>
+        <header>
+        <img class="headerlogo" src="../Images/Flashcard.png" alt="Logo">
+    </header>
+    <!--Menu de navigation sticky-->
+    <div class="topnav" id="myTopnav">
+        <a href="../index.html">Accueil</a>
+        <a href="biography.html">Biographie</a>
+        <!--Dropdown-->
+        <div class="dropdown">
+            <button class="dropbtn">Discographie
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="solo.html">Singles</a>
+                <a href="collab.html">Collaborations</a>
+                <a href="album.html">Albums</a>
+            </div>
+        </div>
+        <a href="quotes.html">Citations</a>
+        <!--Dropdown-->
+        <div class="dropdown">
+            <button class="dropbtn">Galerie
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="photos.html">Photos</a>
+                <a href="videos.html">Vidéos</a>
+                <a href="songs.html">Chansons</a>
+            </div>
+        </div>
+        <a href="quiz.html">Quiz</a>
+        <a href="contact.html">Contact</a>
+        <a href="buymerch.html">Acheter?</a>
+        <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+    </div>
+        <!--Menu burger-->
+    <script>
+        function myFunction() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+    </script>
+
+<div class = "titles">
+    <h2>1. Albums: </h2>
+</div>
+
+<div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="../Images/Flashcard.png" alt="Avatar" >
+    </div>
+    <div class="flip-card-back">
+      <img src="../Images/polak.jpg" alt="Polak" >
+      <p>POLAK est le premier album publie par PLK en Octobre 2018, mettant hommage a son nom d'artiste avant de le changer a PLK.  Il a maintenant 300000 Ventes et 486 millions de streams distribues entres les 18 titres de l'album dans Spotify. La chanson la plus populaire est "Monegasque"</p>
+    </div>
+  </div>
+</div>
+
+<br>
+<br>
+<br>
+<div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="../Images/Flashcard.png" alt="Avatar">
+    </div>
+    <div class="flip-card-back">
+      <img src="../Images/Enna.jpg" alt="Enna" >
+      <p>Enna est le deuxieme et pour l'instant dernier album de PLK, mettant hommage a son frere et sa soeur, en combinant leur noms. Cet album est publIe en aout 2020 et a plus de 200000 ventes et cet album a aussi 18 chansons</p>
+    </div>
+  </div>
+</div>
+
+<div class = "titles">
+    <h2>2. Mixtapes: </h2>
+</div>
+
+
+
+<div class="w3-content w3-display-container">
+  <div class="mySlides">
+    <img src="../Images/Ténèbres.jpg" class="slideimage" alt="Ténèbreux">
+    Tenebreux est la 1e mixtape de PLK, publiee en 2017 avec 11 chansons, etant sa premiere publication avec plus de 10 chansons dans la mixtape. La chanson la plus polulaire est "All Night"
+  </div>
+  <div class="mySlides">
+  <img src="../Images/Platinum.jpg" class="slideimage" alt="Platinum">
+   Platinum est la deuxieme mixtape du rappeur franco-polonais contenant 18 chansons. Plusieurs des chansons dans cette mixtape sont certifiees disque d'or comme "AAA". La chanson la plus populaire est "Copine".
+  </div>
+  <div class="mySlides">
+  <img src="../Images/Mental.jpg" class="slideimage" alt="Mental">
+    Mental est la 3e mixtape de PLK, etant publiee en 2019 et contenant 19 titres. Cette mixtape est la 1ere a avoir 4 chansons certifiee au moins platine, avec la plus populaire etant "Un peu de haine".
+  </div>
+  <div class="mySlides">
+    <img src="../Images/Chambre 140.jpg" class="slideimage" alt="Chambre 140">
+    Chambre 140 est l'addition la plus recente aux mixtapes de PLK, etant publiee en 2024 et divisee en 3 parties. Cette mixtape contient 31 titres, etant sa plus grande publication, avec 2 chansons certifiees <strong class="diamond">diamant</strong>.
+  </div>
+
+
+  <button class="w3-button w3-black w3-display-left" onclick="plusDivs(-1)">&#10094;</button>
+  <button class="w3-button w3-black w3-display-right" onclick="plusDivs(1)">&#10095;</button>
+</div>
+
+<script>
+var slideIndex = 1;
+showDivs(slideIndex);
+
+function plusDivs(n) {
+  showDivs(slideIndex += n);
+}
+
+function showDivs(n) {
+  var i;
+  var x = document.getElementsByClassName("mySlides");
+  if (n > x.length) {slideIndex = 1}
+  if (n < 1) {slideIndex = x.length}
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";  
+  }
+  x[slideIndex-1].style.display = "block";  
+}
+</script>
+</body>
+</html>

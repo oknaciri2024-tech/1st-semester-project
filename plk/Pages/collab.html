@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/stylesheet.css">
+    <link rel="icon" type="image/x-icon" href="../Icons/Website Icon.png">
+    <title>Collaborations</title>
+</head>
+<body>
+        <header>
+        <img class="headerlogo" src="../Images/Flashcard.png" alt="Logo">
+    </header>
+    <!--Menu de navigation sticky-->
+    <div class="topnav" id="myTopnav">
+        <a href="../index.html">Accueil</a>
+        <a href="biography.html">Biographie</a>
+        <!--Dropdown-->
+        <div class="dropdown">
+            <button class="dropbtn">Discographie
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="solo.html">Singles</a>
+                <a href="collab.html">Collaborations</a>
+                <a href="album.html">Albums</a>
+            </div>
+        </div>
+        <a href="quotes.html">Citations</a>
+        <!--Dropdown-->
+        <div class="dropdown">
+            <button class="dropbtn">Galerie
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="photos.html">Photos</a>
+                <a href="videos.html">Vidéos</a>
+                <a href="songs.html">Chansons</a>
+            </div>
+        </div>
+        <a href="quiz.html">Quiz</a>
+        <a href="contact.html">Contact</a>
+        <a href="buymerch.html">Acheter?</a>
+        <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+    </div>
+        <!--Menu burger-->
+    <script>
+        function myFunction() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+    </script>
+    <div class="songpreview">
+        <h2>Faut Pas:</h2>
+    </div>
+    <iframe class="song" data-testid="embed-iframe"  src="https://open.spotify.com/embed/track/2cqtTAnI9E7buORFB9q4ts?utm_source=generator" width="100%"  frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <div class="songpreview">
+        <h2>Attentat :</h2>
+    </div>
+    <iframe  class="song" data-testid="embed-iframe"  src="https://open.spotify.com/embed/track/5ioieZofgvXQK70RFhVohl?utm_source=generator" width="100%"  frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <div class="songpreview">
+        <h2>Pilote:</h2>
+    </div>
+    <iframe  class="song" data-testid="embed-iframe"  src="https://open.spotify.com/embed/track/12GV2Wr4p1hBWQCrQcVsew?utm_source=generator" width="100%"  frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <div class="songpreview">
+        <h2>Astrid:</h2>
+    </div>
+    <iframe  class="song" data-testid="embed-iframe"  src="https://open.spotify.com/embed/track/1n8fHxto2OMcsDBE1fR70H?utm_source=generator" width="100%"  frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <div class="songpreview">
+        <h2>Ca mene a rien:</h2>
+    </div>
+    <iframe  class="song" data-testid="embed-iframe"  src="https://open.spotify.com/embed/track/7GLtEcaxxQpdK63YsiG51g?utm_source=generator" width="100%"  frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</body>
+</html>

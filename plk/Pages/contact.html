@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/stylesheet.css">
+    <link rel="icon" type="image/x-icon" href="../Icons/Website Icon.png">
+    <title>Contact</title>
+</head>
+<body>
+        <header>
+        <img class="headerlogo" src="../Images/Flashcard.png" alt="Logo">
+    </header>
+    <!--Menu de navigation sticky-->
+    <div class="topnav" id="myTopnav">
+        <a href="../index.html">Accueil</a>
+        <a href="biography.html">Biographie</a>
+        <!--Dropdown-->
+        <div class="dropdown">
+            <button class="dropbtn">Discographie
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="solo.html">Singles</a>
+                <a href="collab.html">Collaborations</a>
+                <a href="album.html">Albums</a>
+            </div>
+        </div>
+        <a href="quotes.html">Citations</a>
+        <!--Dropdown-->
+        <div class="dropdown">
+            <button class="dropbtn">Galerie
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="photos.html">Photos</a>
+                <a href="videos.html">Vidéos</a>
+                <a href="songs.html">Chansons</a>
+            </div>
+        </div>
+        <a href="quiz.html">Quiz</a>
+        <a href="contact.html">Contact</a>
+        <a href="buymerch.html">Acheter?</a>
+        <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+    </div>
+        <!--Menu burger-->
+    <script>
+        function myFunction() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+    </script>
+    <img  class="face" src="../Images/f1.jpg" alt="Client">
+    <h2 class="nametag">Cliente: Alice Lemarchand</h2>
+    <h4 class="nametag">Adresse: alice.lemarchand@utt.fr</h4>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    
+    <img  class="face" src="../Images/f1 (1).jpg" alt="Chef de projet">
+    <h2 class="nametag">Chef de projet: Omar Khalid Naciri</h2>
+    <h4 class="nametag">Adresse: omar.khalid@utt.fr</h4>
+</body>
+</html>

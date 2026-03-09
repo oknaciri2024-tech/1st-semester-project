@@ -1,0 +1,104 @@
+<!--Le Quiz a été réalisé à l'aide de l'IA-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/stylesheet.css">
+    <link rel="icon" type="image/x-icon" href="../Icons/Website Icon.png">
+    <title>Quiz!</title>
+</head>
+<body>
+        <header>
+        <img class="headerlogo" src="../Images/Flashcard.png" alt="Logo">
+    </header>
+    <!--Menu de navigation sticky-->
+    <div class="topnav" id="myTopnav">
+        <a href="../index.html">Accueil</a>
+        <a href="biography.html">Biographie</a>
+        <!--Dropdown-->
+        <div class="dropdown">
+            <button class="dropbtn">Discographie
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="solo.html">Singles</a>
+                <a href="collab.html">Collaborations</a>
+                <a href="album.html">Albums</a>
+            </div>
+        </div>
+        <a href="quotes.html">Citations</a>
+        <!--Dropdown-->
+        <div class="dropdown">
+            <button class="dropbtn">Galerie
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="photos.html">Photos</a>
+                <a href="videos.html">Vidéos</a>
+                <a href="songs.html">Chansons</a>
+            </div>
+        </div>
+        <a href="quiz.html">Quiz</a>
+        <a href="contact.html">Contact</a>
+        <a href="buymerch.html">Acheter?</a>
+        <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+    </div>
+        <!--Menu burger-->
+    <script>
+        function myFunction() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+    </script>
+
+    <main class="app">
+    <header class="topbar">
+      <h1 class="title">Quiz rapide</h1>
+      <div class="meta">
+        <span id="progressText">Question 1 / 5</span>
+        <span class="pill" id="scorePill">Score: 0</span>
+      </div>
+    </header>
+
+    <!-- Ecran de quiz -->
+    <section class="card" id="quizScreen" aria-live="polite">
+      <h2 class="question" id="questionText">Question goes here</h2>
+
+      <div class="choices" id="choices"></div>
+
+      <div class="actions">
+        <button class="btn ghost" id="skipBtn" type="button">Je passe</button>
+        <button class="btn" id="nextBtn" type="button" disabled>Prochain</button>
+      </div>
+    </section>
+
+    <!-- Ecran de résultats -->
+    <section class="card hidden" id="resultScreen">
+      <h2 class="question">Resultats:</h2>
+
+      <div class="results">
+        <p class="big" id="finalScore">Vous avez eu 0/0</p>
+        <p class="muted" id="finalPercent">0%</p>
+        <h5 class="comment" id="scoreComment"></h5>
+      </div>
+
+      <div class="review" id="reviewList"></div>
+
+      <div class="actions">
+        <button class="btn" id="restartBtn" type="button">Recommencer</button>
+      </div>
+    </section>
+  </main>
+
+
+
+    <script src="../scripts/scriptquiz.js"></script>
+
+</body>
+</html>

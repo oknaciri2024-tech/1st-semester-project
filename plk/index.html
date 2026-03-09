@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<!--Mise en Tête-->
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="Icons/Website Icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style/stylesheet.css">
+    <title>PLK: Page inofficielle</title>
+</head>
+
+<body>
+    <header>
+        <img class="headerlogo" src="Images/Flashcard.png" alt="Logo">
+    </header>
+    <!--Menu de navigation sticky-->
+    <div class="topnav" id="myTopnav">
+        <a href="#home">Accueil</a>
+        <a href="Pages/biography.html">Biographie</a>
+        <!--Dropdown-->
+        <div class="dropdown">
+            <button class="dropbtn">Discographie
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Pages/solo.html">Singles</a>
+                <a href="Pages/collab.html">Collaborations</a>
+                <a href="Pages/album.html">Albums</a>
+            </div>
+        </div>
+        <a href="Pages/quotes.html">Citations</a>
+        <!--Dropdown-->
+        <div class="dropdown">
+            <button class="dropbtn">Galerie
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="Pages/photos.html">Photos</a>
+                <a href="Pages/videos.html">Vidéos</a>
+                <a href="Pages/songs.html">Chansons</a>
+            </div>
+        </div>
+        <a href="Pages/quiz.html">Quiz</a>
+        <a href="Pages/contact.html">Contact</a>
+        <a href="Pages/buymerch.html">Acheter?</a>
+        <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+    </div>
+    <!--Conteneur de l'acceuil-->
+    <div class="indexcontainer1">
+        <iframe width="300" height="165" src="https://www.youtube.com/embed/y0J3vX9zuYo?si=wFN6f_8ErGffowFH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <P>
+            <h1>QUI EST PLK?</h1>
+            PLK, de son vrai nom Mathieu Pruski, ne le 15 avril 1997 a Paris, est un rappeur et chanteur francais. Il est membre du groupe Panama Bende et du collectif La Confrerie, ce dernier étant composé de trois membres de Paname Bende.
+            En 2015 et 2016, il sort ses premiers EP, Peur de me tromper et Dedans. Il commence sa carrière solo et signe chez le label Panenka Music en juin 2017. Il publie par la suite Tenebreux et Platinum, deux mixtapes qui lui permettent de se faire connaitre. En octobre 2018, il sort Polak, son premier album solo, certifié triple disque de platine. S'ensuivent les projets Mental (2019), Enna (2020), 2069' (2023) et Chambre 140 (2024).
+            A partirde donnees de Decembre 2025, il a environ 5.4 million d'ecouteurs mensuels dans Spotify, avec plusieurs de ses oeuvres atteignant 100 millions d'ecoutes sur la meme platforme.
+        </P>
+    </div>
+    <!--Menu burger-->
+    <script>
+        function myFunction() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

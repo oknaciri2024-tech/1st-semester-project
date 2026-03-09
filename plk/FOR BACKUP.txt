@@ -1,0 +1,19 @@
+FOR BACKUP
+
+HTML HOME LINK  class="active"
+
+CSS active
+
+.active {
+  background-color: #910012;
+  color: white;
+}
+
+
+Singles songs:
+https://open.spotify.com/embed/track/6lZbLMHu98qpkOY0t3efUK?utm_source=generator
+
+<iframe  class="song" data-testid="embed-iframe"  src="" width="100%"  frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+
+<iframe width="300" height="205" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
